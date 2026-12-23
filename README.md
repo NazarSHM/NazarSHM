@@ -2,10 +2,6 @@
 
 **Junior Software Engineer | Python · Backend Development · Data Engineering**
 
-Computer Science graduate based in the Czech Republic. I enjoy building software that processes data, connects services and makes systems easier to monitor and maintain.
-
-I'm looking for junior software engineering opportunities and continuing to develop my skills through hands-on projects.
-
 ## Featured projects
 
 | Project | What I built |
